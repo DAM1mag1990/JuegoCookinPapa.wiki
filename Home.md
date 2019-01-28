@@ -2,4 +2,4 @@ Welcome to the JuegoCookinPapa wiki!
 # Practica DeDin CookingPaPa de <br> Manuel Amor González<br>
 **Fecha**27/1/2019 <br>
 **Curso**2º DAM <br>
-![captura1](https://github.com/DAM1mag1990/JuegoCookinPapa/tree/master/ProyectoJuego/Imagenes/FondoInicio.jpg)
+![FondoInicio.jpg](https://github.com/DAM1mag1990/JuegoCookinPapa/tree/master/ProyectoJuego/Imagenes/FondoInicio.jpg)
